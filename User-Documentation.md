@@ -1,7 +1,7 @@
 # Getting Started
 ## Registering an Account
 If you don't have an existing account, click "Change to Signup" in order to create a new account.
-![](https://github.com/Hong-YC/Hardware-as-a-Service/tree/master/wiki_images/change_to_signup.png)
+![](https://github.com/Hong-YC/Hardware-as-a-Service/blob/master/wiki_images/change_to_signup.png)
 Enter your name in the Username field, unique user ID in the userID field, and secret password in the Password field.
 ![](https://github.com/Hong-YC/Hardware-as-a-Service/tree/master/wiki_images/signup.png)
 If you've already created an account, simply sign in with your existing credentials.
